@@ -305,7 +305,7 @@ HTML_CONTENT = """<!DOCTYPE html>
                 <a href="https://divya-computer-m27.github.io/divya-computers/" target="_blank" class="group glass-card rounded-3xl overflow-hidden border border-gray-800 hover:border-cyan-400 transition flex flex-col justify-between">
                     <div>
                         <div class="h-52 relative overflow-hidden">
-                            <img src="divya.png" alt="Divya Computers Preview" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <img src="divya-computers.jpg" alt="Divya Computers Preview" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                             <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-gray-900/40 to-transparent"></div>
                             <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-semibold bg-cyan-500/80 text-black">Tech & Computer Repair</span>
                         </div>
@@ -326,7 +326,7 @@ HTML_CONTENT = """<!DOCTYPE html>
                 <a href="https://smartbiz-ai-d3aca.web.app/" target="_blank" class="group glass-card rounded-3xl overflow-hidden border border-gray-800 hover:border-purple-400 transition flex flex-col justify-between">
                     <div>
                         <div class="h-52 relative overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80" alt="SmartBiz AI Preview" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <img src="smartbiz-ai.jpg" alt="SmartBiz AI Preview" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                             <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-gray-900/40 to-transparent"></div>
                             <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-semibold bg-purple-500/80 text-white">AI Automation App</span>
                         </div>
@@ -347,7 +347,7 @@ HTML_CONTENT = """<!DOCTYPE html>
                 <a href="https://srishti-real-estate.web.app/" target="_blank" class="group glass-card rounded-3xl overflow-hidden border border-gray-800 hover:border-emerald-400 transition flex flex-col justify-between">
                     <div>
                         <div class="h-52 relative overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&q=80" alt="Srishti Real Estate Preview" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <img src="srishti-real-estate.jpg" alt="Srishti Real Estate Preview" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                             <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-gray-900/40 to-transparent"></div>
                             <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/80 text-black">Real Estate Portal</span>
                         </div>
@@ -368,7 +368,7 @@ HTML_CONTENT = """<!DOCTYPE html>
                 <a href="https://artistworldsr2027-max.github.io/" target="_blank" class="group glass-card rounded-3xl overflow-hidden border border-gray-800 hover:border-pink-400 transition flex flex-col justify-between">
                     <div>
                         <div class="h-52 relative overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80" alt="Artist World S.R Preview" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <img src="artist-world.jpg" alt="Artist World S.R Preview" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                             <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-gray-900/40 to-transparent"></div>
                             <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-semibold bg-pink-500/80 text-white">EdTech & YouTube</span>
                         </div>
@@ -380,6 +380,27 @@ HTML_CONTENT = """<!DOCTYPE html>
                     <div class="px-6 py-4 bg-gray-900/80 border-t border-gray-800 flex justify-between items-center">
                         <span class="text-xs text-gray-400">artistworldsr2027-max.github.io</span>
                         <span class="text-pink-400 text-xs font-bold flex items-center gap-1 group-hover:translate-x-1 transition">
+                            Visit Live Site <i class="fas fa-external-link-alt"></i>
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Project 5: Holidays Factory -->
+                <a href="https://creatora-sr.github.io/holidays-factory/" target="_blank" class="group glass-card rounded-3xl overflow-hidden border border-gray-800 hover:border-amber-400 transition flex flex-col justify-between">
+                    <div>
+                        <div class="h-52 relative overflow-hidden">
+                            <img src="holidays-factory.jpg" alt="Holidays Factory Preview" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-gray-900/40 to-transparent"></div>
+                            <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/80 text-black">Travel & Tourism</span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-white group-hover:text-amber-400 transition">Holidays Factory</h3>
+                            <p class="text-xs text-gray-300 mt-2">Curated holiday packages and destination guides with special bookings, secure admin dashboard and built-in travel mini-games.</p>
+                        </div>
+                    </div>
+                    <div class="px-6 py-4 bg-gray-900/80 border-t border-gray-800 flex justify-between items-center">
+                        <span class="text-xs text-gray-400">creatora-sr.github.io/holidays-factory</span>
+                        <span class="text-amber-400 text-xs font-bold flex items-center gap-1 group-hover:translate-x-1 transition">
                             Visit Live Site <i class="fas fa-external-link-alt"></i>
                         </span>
                     </div>
