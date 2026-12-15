@@ -109,7 +109,6 @@ HTML_CONTENT = """<!DOCTYPE html>
                 <a href="#about" class="hover:text-cyan-400 transition">About Me</a>
                 <a href="#expertise" class="hover:text-cyan-400 transition">Expertise</a>
                 <a href="#portfolio" class="hover:text-cyan-400 transition">Client Work</a>
-                <a href="#pricing" class="hover:text-cyan-400 transition">Pricing Plans</a>
                 <a href="#contact" class="px-5 py-2 rounded-full bg-gradient-to-r from-cyan-500 to-purple-600 text-white font-semibold shadow-lg hover:opacity-90 transition">
                     Contact Us
                 </a>
@@ -456,99 +455,6 @@ HTML_CONTENT = """<!DOCTYPE html>
         </div>
     </section>
 
-    <!-- PRICING PACKAGES SECTION -->
-    <section id="pricing" class="py-20 px-6">
-        <div class="max-w-6xl mx-auto">
-            <div class="text-center mb-12">
-                <span class="text-cyan-400 font-bold text-xs uppercase tracking-widest">TRANSPARENT PRICING</span>
-                <h2 class="text-3xl md:text-4xl font-extrabold text-white mt-2">Flexible Packages For Every Business</h2>
-                <p class="text-gray-400 text-sm mt-2">Choose between monthly flexible plans or save up to 20% on yearly plans.</p>
-            </div>
-
-            <!-- Pricing Toggle Switch -->
-            <div class="flex justify-center items-center gap-4 mb-16">
-                <span id="monthlyLabel" class="text-sm font-bold text-cyan-400">Monthly</span>
-                <button id="pricingToggle" onclick="togglePricing()" class="w-14 h-8 bg-gray-800 rounded-full p-1 border border-gray-700 relative transition">
-                    <div id="toggleDot" class="w-6 h-6 bg-cyan-400 rounded-full transition-all transform translate-x-0"></div>
-                </button>
-                <span id="yearlyLabel" class="text-sm font-medium text-gray-400 flex items-center gap-2">
-                    Yearly Package <span class="px-2 py-0.5 rounded-full text-[10px] bg-emerald-500/20 text-emerald-400 font-bold">SAVE 20%</span>
-                </span>
-            </div>
-
-            <!-- Pricing Cards Grid -->
-            <div class="grid md:grid-cols-3 gap-8">
-                
-                <!-- Starter Package -->
-                <div class="glass-card p-8 rounded-3xl border border-gray-800 relative flex flex-col justify-between">
-                    <div>
-                        <h3 class="text-xl font-bold text-white mb-2">Starter</h3>
-                        <p class="text-xs text-gray-400 mb-6">Perfect for Creators & Small Businesses</p>
-                        <div class="text-3xl font-black text-white mb-6">
-                            <span id="starterPrice">₹5,999</span>
-                            <span id="starterPeriod" class="text-xs font-normal text-gray-400">/month</span>
-                        </div>
-                        <ul class="space-y-3 text-sm text-gray-300 mb-8">
-                            <li class="flex items-center gap-2"><i class="fas fa-check text-cyan-400"></i> 1 AI Agent Setup</li>
-                            <li class="flex items-center gap-2"><i class="fas fa-check text-cyan-400"></i> AI Video & Graphic Design</li>
-                            <li class="flex items-center gap-2"><i class="fas fa-check text-cyan-400"></i> Web & Banner Design</li>
-                            <li class="flex items-center gap-2"><i class="fas fa-check text-cyan-400"></i> Basic Revisions & Support</li>
-                        </ul>
-                    </div>
-                    <a href="https://wa.me/917015804907?text=Hi%20Sneha,%20I%20am%20interested%20in%20Starter%20Package" target="_blank" class="w-full py-3 rounded-xl bg-gray-800 text-cyan-400 font-bold text-center hover:bg-cyan-500 hover:text-black transition">
-                        Select Plan
-                    </a>
-                </div>
-
-                <!-- Growth Package (Most Popular) -->
-                <div class="glass-card p-8 rounded-3xl border-2 border-cyan-400 relative flex flex-col justify-between glow-box">
-                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-gradient-to-r from-cyan-500 to-purple-600 text-white font-extrabold text-xs tracking-wider uppercase">
-                        Most Popular
-                    </div>
-                    <div>
-                        <h3 class="text-xl font-bold text-white mb-2">Growth</h3>
-                        <p class="text-xs text-gray-400 mb-6">More Reach, Engagement & Sales</p>
-                        <div class="text-3xl font-black text-white mb-6">
-                            <span id="growthPrice">₹9,999</span>
-                            <span id="growthPeriod" class="text-xs font-normal text-gray-400">/month</span>
-                        </div>
-                        <ul class="space-y-3 text-sm text-gray-300 mb-8">
-                            <li class="flex items-center gap-2"><i class="fas fa-check text-cyan-400"></i> Up to 3 AI Agents</li>
-                            <li class="flex items-center gap-2"><i class="fas fa-check text-cyan-400"></i> Advanced AI Video Creation</li>
-                            <li class="flex items-center gap-2"><i class="fas fa-check text-cyan-400"></i> SEO Web Design & Graphics</li>
-                            <li class="flex items-center gap-2"><i class="fas fa-check text-cyan-400"></i> Priority Client Support</li>
-                        </ul>
-                    </div>
-                    <a href="https://wa.me/917015804907?text=Hi%20Sneha,%20I%20am%20interested%20in%20Growth%20Package" target="_blank" class="w-full py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-purple-600 text-white font-bold text-center shadow-lg hover:opacity-90 transition">
-                        Select Plan
-                    </a>
-                </div>
-
-                <!-- Premium Package -->
-                <div class="glass-card p-8 rounded-3xl border border-gray-800 relative flex flex-col justify-between">
-                    <div>
-                        <h3 class="text-xl font-bold text-white mb-2">Premium</h3>
-                        <p class="text-xs text-gray-400 mb-6">Full Creative Power & All-in-One</p>
-                        <div class="text-3xl font-black text-white mb-6">
-                            <span id="premiumPrice">₹17,999</span>
-                            <span id="premiumPeriod" class="text-xs font-normal text-gray-400">/month</span>
-                        </div>
-                        <ul class="space-y-3 text-sm text-gray-300 mb-8">
-                            <li class="flex items-center gap-2"><i class="fas fa-check text-cyan-400"></i> Up to 5 Custom AI Agents</li>
-                            <li class="flex items-center gap-2"><i class="fas fa-check text-cyan-400"></i> Full Video, Content & Graphic Suite</li>
-                            <li class="flex items-center gap-2"><i class="fas fa-check text-cyan-400"></i> Complete Custom Website Setup</li>
-                            <li class="flex items-center gap-2"><i class="fas fa-check text-cyan-400"></i> Dedicated Support & Revisions</li>
-                        </ul>
-                    </div>
-                    <a href="https://wa.me/917015804907?text=Hi%20Sneha,%20I%20am%20interested%20in%20Premium%20Package" target="_blank" class="w-full py-3 rounded-xl bg-gray-800 text-cyan-400 font-bold text-center hover:bg-cyan-500 hover:text-black transition">
-                        Select Plan
-                    </a>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
     <!-- CONTACT SECTION -->
     <section id="contact" class="py-20 px-6 bg-slate-950/50">
         <div class="max-w-4xl mx-auto glass-card p-10 rounded-3xl border border-gray-800 text-center">
@@ -611,53 +517,6 @@ HTML_CONTENT = """<!DOCTYPE html>
         <p>© 2026 CREATORA S.R — Where Ideas Become Creation. All rights reserved.</p>
         <p class="mt-1">Founded by Sneha Rani | Hisar, Haryana</p>
     </footer>
-
-    <!-- JavaScript For Interactive Pricing Toggle -->
-    <script>
-        let isYearly = false;
-        function togglePricing() {
-            isYearly = !isYearly;
-            const toggleDot = document.getElementById('toggleDot');
-            const monthlyLabel = document.getElementById('monthlyLabel');
-            const yearlyLabel = document.getElementById('yearlyLabel');
-
-            const starterPrice = document.getElementById('starterPrice');
-            const growthPrice = document.getElementById('growthPrice');
-            const premiumPrice = document.getElementById('premiumPrice');
-
-            const starterPeriod = document.getElementById('starterPeriod');
-            const growthPeriod = document.getElementById('growthPeriod');
-            const premiumPeriod = document.getElementById('premiumPeriod');
-
-            if (isYearly) {
-                toggleDot.classList.add('translate-x-6');
-                monthlyLabel.classList.remove('text-cyan-400');
-                monthlyLabel.classList.add('text-gray-400');
-                yearlyLabel.classList.add('text-cyan-400');
-
-                starterPrice.innerText = "₹39,999";
-                growthPrice.innerText = "₹79,999";
-                premiumPrice.innerText = "₹1,49,999";
-
-                starterPeriod.innerText = "/year";
-                growthPeriod.innerText = "/year";
-                premiumPeriod.innerText = "/year";
-            } else {
-                toggleDot.classList.remove('translate-x-6');
-                yearlyLabel.classList.remove('text-cyan-400');
-                yearlyLabel.classList.add('text-gray-400');
-                monthlyLabel.classList.add('text-cyan-400');
-
-                starterPrice.innerText = "₹5,999";
-                growthPrice.innerText = "₹9,999";
-                premiumPrice.innerText = "₹17,999";
-
-                starterPeriod.innerText = "/month";
-                growthPeriod.innerText = "/month";
-                premiumPeriod.innerText = "/month";
-            }
-        }
-    </script>
 
     <!-- Background Animation + Cursor Spark -->
     <script>
