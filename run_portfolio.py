@@ -193,6 +193,52 @@ HTML_CONTENT = """<!DOCTYPE html>
                 </div>
 
             </div>
+
+            <!-- Professional Background -->
+                <div class="mt-16">
+                    <div class="grid md:grid-cols-2 gap-10 items-start">
+                        <div>
+                            <span class="text-cyan-400 font-bold tracking-widest text-xs uppercase mb-2 block">PROFESSIONAL BACKGROUND</span>
+                            <h3 class="text-2xl md:text-3xl font-extrabold text-white mb-4 leading-snug">6+ Years in IT, AI &amp; Digital Transformation</h3>
+                            <p class="text-gray-300 leading-relaxed mb-4">
+                                With <strong>6 Years of Experience</strong> in the IT and digital technology industry, I specialize in managing, coordinating, and overseeing IT operations while driving technological innovation and digital transformation.
+                            </p>
+                            <p class="text-gray-400 leading-relaxed mb-6">
+                                At <strong>Holidays Factory</strong>, I contribute to IT department management, technology infrastructure, digital operations, and the integration of modern technology solutions to strengthen business performance and enhance customer experiences.
+                            </p>
+                            <div class="p-6 rounded-2xl glass-card border-l-4 border-purple-500">
+                                <h4 class="text-white font-bold text-base mb-2 flex items-center gap-2">
+                                    <i class="fas fa-eye text-purple-400"></i> Professional Vision
+                                </h4>
+                                <p class="text-sm text-gray-300 leading-relaxed">
+                                    My vision is to bring together technology, artificial intelligence, automation, and creativity to build smarter business ecosystems. I believe in transforming complex challenges into efficient digital solutions and creating technology-driven experiences that support sustainable business growth.
+                                </p>
+                            </div>
+                            <p class="mt-6 text-xl md:text-2xl font-extrabold leading-snug text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-500">
+                                &ldquo;Leading Technology. Driving Innovation. Building the Digital Future.&rdquo;
+                            </p>
+                        </div>
+
+                        <div>
+                            <h4 class="text-white font-bold text-lg mb-4 flex items-center gap-2">
+                                <i class="fas fa-cogs text-cyan-400"></i> Core Expertise &amp; Responsibilities
+                            </h4>
+                            <ul class="space-y-3">
+                                <li class="flex items-start gap-3 p-3 rounded-xl bg-gray-900/60 border border-gray-800 hover:border-cyan-400 transition"><i class="fas fa-check-circle text-cyan-400 mt-1"></i><span class="text-sm text-gray-300"><strong class="text-white">IT Department Management:</strong> IT operations, departmental coordination, system management, technical supervision, and digital infrastructure</span></li>
+                                <li class="flex items-start gap-3 p-3 rounded-xl bg-gray-900/60 border border-gray-800 hover:border-cyan-400 transition"><i class="fas fa-check-circle text-cyan-400 mt-1"></i><span class="text-sm text-gray-300"><strong class="text-white">Artificial Intelligence:</strong> AI solutions, AI-powered applications, intelligent systems, and AI integration</span></li>
+                                <li class="flex items-start gap-3 p-3 rounded-xl bg-gray-900/60 border border-gray-800 hover:border-cyan-400 transition"><i class="fas fa-check-circle text-cyan-400 mt-1"></i><span class="text-sm text-gray-300"><strong class="text-white">AI Agent Development:</strong> Custom AI agents, intelligent assistants, and business-oriented AI solutions</span></li>
+                                <li class="flex items-start gap-3 p-3 rounded-xl bg-gray-900/60 border border-gray-800 hover:border-cyan-400 transition"><i class="fas fa-check-circle text-cyan-400 mt-1"></i><span class="text-sm text-gray-300"><strong class="text-white">Automation &amp; Workflows:</strong> Business process automation, workflow optimization, and system integration</span></li>
+                                <li class="flex items-start gap-3 p-3 rounded-xl bg-gray-900/60 border border-gray-800 hover:border-cyan-400 transition"><i class="fas fa-check-circle text-cyan-400 mt-1"></i><span class="text-sm text-gray-300"><strong class="text-white">Web Development:</strong> Website development, web designing, responsive platforms, and digital infrastructure</span></li>
+                                <li class="flex items-start gap-3 p-3 rounded-xl bg-gray-900/60 border border-gray-800 hover:border-cyan-400 transition"><i class="fas fa-check-circle text-cyan-400 mt-1"></i><span class="text-sm text-gray-300"><strong class="text-white">Digital Marketing:</strong> Online brand positioning, promotional strategies, digital campaigns, and business growth</span></li>
+                                <li class="flex items-start gap-3 p-3 rounded-xl bg-gray-900/60 border border-gray-800 hover:border-cyan-400 transition"><i class="fas fa-check-circle text-cyan-400 mt-1"></i><span class="text-sm text-gray-300"><strong class="text-white">Promotional Video Production:</strong> AI-powered videos, corporate promotions, video editing, and brand storytelling</span></li>
+                                <li class="flex items-start gap-3 p-3 rounded-xl bg-gray-900/60 border border-gray-800 hover:border-cyan-400 transition"><i class="fas fa-check-circle text-cyan-400 mt-1"></i><span class="text-sm text-gray-300"><strong class="text-white">Graphic Designing:</strong> Professional graphics, branding materials, promotional creatives, and visual communication</span></li>
+                                <li class="flex items-start gap-3 p-3 rounded-xl bg-gray-900/60 border border-gray-800 hover:border-cyan-400 transition"><i class="fas fa-check-circle text-cyan-400 mt-1"></i><span class="text-sm text-gray-300"><strong class="text-white">Technology Integration:</strong> Connecting modern tools, platforms, software, and business systems</span></li>
+                                <li class="flex items-start gap-3 p-3 rounded-xl bg-gray-900/60 border border-gray-800 hover:border-cyan-400 transition"><i class="fas fa-check-circle text-cyan-400 mt-1"></i><span class="text-sm text-gray-300"><strong class="text-white">Modern IT Solutions:</strong> Implementing innovative, scalable, and technology-driven solutions for business operations</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
         </div>
     </section>
 
